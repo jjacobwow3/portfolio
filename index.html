@@ -39,7 +39,7 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--ink
 </style>
 <header class="top px">
   <a class="id" href="#top">JACOB MA</a>
-  <nav class="m"><a href="#experience">Experience</a><a href="#archive">Archive</a><a href="#materials">Materials</a><a href="#contact">Contact</a></nav>
+  <nav class="m"><a href="#experience">Experience</a><a href="#archive">Archive</a><a href="#contributions">Contributions</a><a href="#materials">Materials</a><a href="#contact">Contact</a></nav>
   <span class="m" id="clock">Toronto --:--:--</span>
 </header>
 
@@ -175,6 +175,31 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--ink
 @media(max-width:900px){.mat{grid-template-columns:repeat(2,minmax(0,1fr))}.mat>div:nth-child(2){border-right:0}.mat>div:nth-child(-n+2){border-bottom:1px solid var(--ink)}}
 @media(max-width:480px){.mat{grid-template-columns:minmax(0,1fr)}.mat>div{border-right:0;border-bottom:1px solid var(--ink)}}
 </style>
+<style>
+.cb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,3vw,48px);padding:clamp(18px,2.4vw,32px) 0;border-bottom:1px solid var(--ink)}
+.cb h3{margin:0;font-weight:900;font-size:clamp(28px,3.6vw,52px);line-height:.9;letter-spacing:-.045em;overflow-wrap:anywhere}
+.cb .m.s{display:block;margin-top:12px;color:var(--mid)}
+.cb p{margin:0 0 14px;max-width:56ch}
+.pr{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.pr a{display:grid;grid-template-columns:5ch minmax(0,1fr) auto;gap:12px;padding:13px 0;border-bottom:1px solid var(--ink);text-decoration:none;transition:background .25s,color .25s,padding .25s}
+.pr a:hover{background:var(--ink);color:var(--bg);padding-inline:10px}
+.pr .st{white-space:nowrap}
+@media(max-width:700px){.cb{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contributions" class="px">
+  <div class="sh"><h2>CONTRIBUTIONS</h2><span class="m">Merged pull requests</span></div>
+  <div class="cb rv">
+    <div><h3>CISC226GROUP</h3><span class="m s">ZihangChen / CISC226Group<br>Team game / 2024</span></div>
+    <div>
+      <p>A team-built game for Queen's CISC 226 (game design). I contributed development work through pull requests that were reviewed and merged into the main branch.</p>
+      <ul class="pr m">
+        <li><a href="https://github.com/ZihangChen/CISC226Group/pull/3"><span>#3</span><span>Dev branch merge</span><span class="st">Merged / Apr 2024 ↗</span></a></li>
+        <li><a href="https://github.com/ZihangChen/CISC226Group/pull/1"><span>#1</span><span>Dev branch merge</span><span class="st">Merged / Mar 2024 ↗</span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section id="materials" class="px">
   <div class="sh"><h2>MATERIALS</h2><span class="m">Composition</span></div>
   <div class="mat" id="mat"></div>
