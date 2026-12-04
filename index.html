@@ -39,7 +39,7 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--ink
 </style>
 <header class="top px">
   <a class="id" href="#top">JACOB MA</a>
-  <nav class="m"><a href="#archive">Archive</a><a href="#materials">Materials</a><a href="#contact">Contact</a></nav>
+  <nav class="m"><a href="#experience">Experience</a><a href="#archive">Archive</a><a href="#materials">Materials</a><a href="#contact">Contact</a></nav>
   <span class="m" id="clock">Toronto --:--:--</span>
 </header>
 
@@ -78,8 +78,9 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--ink
       <table class="spec m">
         <tr><td>Role</td><td>Software developer</td></tr>
         <tr><td>Base</td><td>Toronto, CA</td></tr>
-        <tr><td>Education</td><td>Queen's University — Computing, graduate</td></tr>
+        <tr><td>Education</td><td>Queen's University — Bachelor of Computing (Hons)</td></tr>
         <tr><td>Focus</td><td>Full-stack / game dev</td></tr>
+        <tr><td>Speaks</td><td>English / Mandarin</td></tr>
         <tr><td>Status</td><td><span id="blink">●</span> Available</td></tr>
       </table>
     </div>
@@ -129,6 +130,32 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--ink
 .it span.go{opacity:.6;border-bottom-style:dashed}
 @media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.it{border-right:0}.it:nth-last-child(2){border-bottom:1px solid var(--ink)}}
 </style>
+<style>
+.xp{border-bottom:1px solid var(--ink)}
+.xr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,3vw,48px);padding:clamp(18px,2.4vw,32px) 0}
+.xr h3{margin:0;font-weight:900;font-size:clamp(34px,4.4vw,64px);line-height:.88;letter-spacing:-.045em}
+.xr .m{display:block;margin-top:12px;color:var(--mid)}
+.xr ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.xr li{padding:12px 0 12px 2.4em;border-bottom:1px solid var(--ink);position:relative;transition:background .25s,color .25s,padding .25s}
+.xr li::before{content:attr(data-n);position:absolute;left:0;font:400 12px "JetBrains Mono",monospace;top:15px}
+.xr li:hover{background:var(--ink);color:var(--bg);padding-left:3em}
+@media(max-width:700px){.xr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experience" class="px">
+  <div class="sh"><h2>EXPERIENCE</h2><span class="m">Work history</span></div>
+  <div class="xp rv">
+    <div class="xr">
+      <div><h3>TRADR</h3><span class="m">Application developer<br>Toronto, ON / May 2024 – Present</span></div>
+      <ul>
+        <li data-n="01">Built a React and Next.js web app that tracks collections of thousands of trading cards.</li>
+        <li data-n="02">Kept card and market data in sync with PostgreSQL.</li>
+        <li data-n="03">Designed the REST API that moves collection data between the front end and back end.</li>
+        <li data-n="04">Made the interface responsive across phones, tablets and desktop.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section id="archive" class="px">
   <div class="sh"><h2>ARCHIVE</h2><span class="m">05 items / 2024–2026</span></div>
   <div class="grid" id="grid"></div>
@@ -184,14 +211,14 @@ const GH='https://github.com/jjacobwow3/';
 const items=[
  {t:'Audio Twin Finder',y:'2026',d:'A live web app that matches people with their Spotify Wrapped "audio twin." Upload your Wrapped screenshots and get paired with the person who shares your twin.',stack:'Web / Render / Turso',st:'Live',url:GH+'audio-twin-finder'},
  {t:'Project M2',y:'2026',d:'A 2D boss-rush roguelite in Unity 6. Mega Man-style movement, run-building weapon augments, a Hades-style weapon system and multi-phase bosses.',stack:'Unity 6 / C# / URP 2D',st:'In production',url:''},
- {t:'Davy Blackjack',y:'2024',d:'A blackjack card game written in C#.',stack:'C#',st:'Complete',url:GH+'davy-blackjack-1'},
+ {t:'Davy Blackjack',y:'2024',d:'A pirate-themed blackjack game built in Unity by a team of five. I led design and project management and wrote core game logic in C#.',stack:'Unity / C#',st:'Complete',url:GH+'davy-blackjack-1'},
  {t:'Person Identifier',y:'2024',d:'A Python project for identifying people in images.',stack:'Python / Computer vision',st:'Complete',url:GH+'Person-Identifier'},
  {t:'Archivle',y:'2026',d:'A personal project, now live.',stack:'TBA',st:'Live',url:'',lk:'Live'}
 ];
 const mats=[
  ['Languages',['Python','Java','C#','C / C++','JavaScript','TypeScript','HTML / CSS','PHP']],
- ['Frameworks',['React','Next.js','Node.js','Angular','Flask','Django','Qt','SFML','Tailwind']],
- ['Data / hosting',['PostgreSQL','MySQL','MongoDB','Firebase','Turso','Vercel','Render']],
+ ['Frameworks',['React','Next.js','Node.js','Angular','Flask','Django','.NET','Qt','SFML','Tailwind']],
+ ['Data / hosting',['PostgreSQL','MySQL','MongoDB','Firebase','Turso','Docker','Vercel','Render']],
  ['Tools',['Unity','Git / GitHub','Jira','Figma','OpenCV','Jupyter','scikit-learn']]
 ];
 const pad=n=>String(n).padStart(3,'0');
