@@ -1,422 +1,222 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Jacob Ma</title>
-        <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="mediaqueries.css">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JACOB MA — Index</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cold, monolithic, industrial — a runway house's archive index, not a template.
+   IDEA: the page is a factory spec sheet / product catalog: each project is an item with a part number and spec table.
+   PICTURE: a tall black-and-white lookbook portrait with a live crosshair and coordinate readout.
+   COLOUR and TYPE: poured-concrete grey, carbon black, nothing else. Inter Tight 900 compressed for mass, JetBrains Mono for spec data.
+   LAYOUT: hard 1px black rules, a visible 12-column grid, giant type touching the edges, black bands for weight. */
+:root{color-scheme:light;--bg:#d3d1cc;--ink:#0b0b0b;--mid:#6f6c66;--pale:#c4c2bc;--blk:#0b0b0b}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Inter Tight",Helvetica,Arial,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.35;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.m{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.02em;text-transform:uppercase}
+.px{padding-inline:max(3vw,14px)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.1,1)}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
 
-    </head>
-    <body>
-        <nav role="main" id="desktop-nav">
-            <div class="logo">Jacob Ma 🔥</div>
-            <div>
-                <ul class="nav-links">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </div>
-        </nav>
-        <nav role="main" id="hamburger-nav">
-            <div class="logo">Jacob Ma 🔥</div>
-            <div class="hamburger-menu">
-                <div class="hamburger-icon" onclick="toggleMenu()">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-                <div class="menu-links">
-                    <li><a href="#about" onclick="toggleMenu()">About</a></li>
-                    <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
-                    <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-                    <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-                </div>
-            </div>
-        </nav>
-        <section id="profile">
-            <div class="section__pic-container2">
-                <img src="./assets/Jacob.jpg" alt="profile pic" />
-            </div>
-            <div class="section__text">
-                <p class="section__text__p1">Hello, I'm</p>
-                <h1 class="title"> Jacob Ma </h1>
-                <p class="section_text_p2"> Software Developer </p>
-                <div class="btn-container">
-                    <button class="btn btn-color-2" onclick="window.open('./assets/resume.pdf')">
-                    Download CV
-                </button>
-                <button class="btn btn-color-1" onclick="location.href='./#contact'">
-                    Contact Info
-                </button>
-                </div>
-                <div id="socials-container">                 
-                    <a href="https://www.linkedin.com/in/jacobma03/" target="_blank">
-                        <img 
-                            width="35" 
-                            src="./assets/linkedin.png" 
-                            alt = "My LinkedIn profile"
-                            class="icon">
-                    </a>
-                    <a href="https://github.com/bleed3m" target="_blank">
-                        <img 
-                            src="./assets/github.png" 
-                            alt = "My Github profile" 
-                            class="icon">
-                    </a>
-                    <a href="https://open.spotify.com/user/xo9vhq71lg0u15rligw9s0exc?si=04834df1ee8a4995" target="_blank">
-                        <img src="./assets/spotify.png" alt = "My Spotify profile" 
-                        class="icon">
-                    </a>                
-                </div>
-            </div>     
-        </section>
-        <section id="about" >
-            <p class="section__text__p1 hidden">Get To Know More</p>
-            <h1 class="title hidden">About Me</h1>
-            <div class="section-container hidden"> 
-                <div class="section__pic-container">
-                    <img 
-                        height="80"
-                        src="./assets/crown.png"
-                        alt="Profile picture"
-                        class="crown mobile-hide"
-                    />
-                    <img 
-                        height="555"
-                        src="./assets/picture1.jpg"
-                        alt="Profile picture"
-                        class="about-pic"
-                    />
-                </div>
-                <div class="about-details-container">
-                    <div class="about-containers">
-                        <div class="text-container">
-                            <p3>Hi, I'm Jacob Ma. I'm a full stack 
-                                and game developer currently studying 
-                                at Queen's University in the computing 
-                                program. Outside of coding, I love to 
-                                stay active by playing basketball, and 
-                                I enjoy playing video games with my friends.
-                            </p3>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <img 
-            src="./assets/arrow.png" 
-            alt="Arrow icon" 
-            class="icon arrow hidden"
-            onclick="location.href='./#skills'"
-            />
-        </section>        
-        <section id="skills">
-            <p class="section__text__p1 hidden">My Favourite</p>
-            <h1 class="title hidden">Skills</h1>
-            <div class="skills-big-container">
-                <div class="skills-container-container">
-                    <div class="skills-container color-container hidden">
-                        <h2 class="project-sub-title project-title">Languages</h2>
-                        <div class="skills-article-container">
-                            <img
-                                src="./assets/skill_icons/python.png"
-                                alt="Python"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/java.png"
-                                alt="Java"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/c.png"
-                                alt="C"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/cpp.png"
-                                alt="C++"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/html.png"
-                                alt="html"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/css.png"
-                                alt="css"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/js.png"
-                                alt="js"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/ts.png"
-                                alt="ts"
-                                class="skills-icon bounce"
-                            />
-                        </div>                
-                    </div>
-                    <div class="skills-container color-container hidden">
-                        <h3 class="project-sub-title project-title">Frameworks and Databases</h3>
-                        <div class="skills-article-container">
-                            <img
-                                src="./assets/skill_icons/react.png"
-                                alt="React"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/node.png"
-                                alt="Node"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/qt.png"
-                                alt="qt"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/firebase.png"
-                                alt="Firebase"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/sfml.png"
-                                alt="sfml"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/angular.png"
-                                alt="Angular"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/flask.png"
-                                alt="Flask"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/next.png"
-                                alt="Next.js"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/mysql.png"
-                                alt="MySQL"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/postgresql.png"
-                                alt="PostgreSQL"
-                                class="skills-icon bounce"
-                            />
-                        </div>                
-                    </div>
-                    <div class="skills-container color-container hidden">
-                        <h2 class="project-sub-title project-title">Tools</h2>
-                        <div class="skills-article-container">
-                            <img
-                                src="./assets/skill_icons/jira.png"
-                                alt="Jira"
-                                class="skills-icon bounce"
-                                />
-                            <img
-                                src="./assets/skill_icons/git.png"
-                                alt="Git"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/unity.png"
-                                alt="Unity"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/figma.png"
-                                alt="figma"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/opencv.png"
-                                alt="opencv"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/jupyter.png"
-                                alt="jupyter"
-                                class="skills-icon bounce"
-                            />
-                            <img
-                                src="./assets/skill_icons/sklearn.png"
-                                alt="sklearn"
-                                class="skills-icon bounce"
-                            />
-                        </div>                
-                    </div>
-                </div>
-            </div>
-            <img
-                src="./assets/arrow.png"
-                alt="Arrow icon"
-                class="icon arrow hidden"
-                onclick="location.href='./#projects'"
-            />            
-        </section>
-        <section id="projects">
-            <p class="section__text__p1 hidden">Check Out My</p>
-            <h1 class="title hidden">Projects</h1>
-            <div class="project-details-container">
-                <div class="project-about-containers">
-                    <div class="project-container color-container hidden">
-                        <div class="article-container">
-                            <img 
-                                src="./assets/dash.png" 
-                                alt="Project 1"
-                                class="project-img"
-                            />
-                        </div>
-                        <h2 class="project-sub-title project-title">Invoice Dashboard</h2>
-                        <div class="btn-container">
-                            <button 
-                                class="btn btn-color-2 project-btn" 
-                                onclick=
-                                "window.open('https://github.com/jjacobwow3/Tradr-Acme', '_blank')"
-                            >
-                                Github
-                            </button>
-                            <button 
-                                class="btn btn-color-2 project-btn" 
-                                onclick=
-                                "window.open('https://nextjs-dashboard-olive-one-50.vercel.app/', '_blank')"
-                            >
-                                Demo
-                            </button>
-                        </div>
-                    </div>
-                    <div class="project-container color-container hidden">
-                        <div class="article-container">
-                            <img 
-                                src="./assets/davy.png" 
-                                alt="Project 1"
-                                class="project-img"
-                            />
-                        </div>
-                        <h2 class="project-sub-title project-title">Davy Blackjack</h2>
-                        <div class="btn-container">
-                            <button 
-                                class="btn btn-color-2 project-btn" 
-                                onclick=
-                                "window.open('https://github.com/bleed3m/davy-blackjack-1','_blank')"
-                            >
-                                Github
-                            </button>
-                            <button 
-                                class="btn btn-color-2 project-btn" 
-                                onclick=
-                                "window.open('https://youtu.be/UZny70cxQPM','_blank')"
-                            >
-                                Demo
-                            </button>
-                        </div>
-                    </div>
-                    <div class="project-container color-container hidden">
-                        <div class="article-container">
-                            <img 
-                                src="./assets/personIdentifier.png" 
-                                alt="Project 1"
-                                class="project-img"
-                            />
-                        </div>
-                        <h5 class="project-sub-title project-title">Person Identifier</h5>
-                        <div class="btn-container">
-                            <button 
-                                class="btn btn-color-2 project-btn" 
-                                onclick=
-                                "window.open('https://github.com/jjacobwow3/Person-Identifier', '_blank')""
-                            >
-                                Github
-                            </button>
-                            <button 
-                            class="btn btn-color-2 project-btn" 
-                            onclick=
-                            "window.open('https://youtu.be/_PdOTFDaH2s','_blank')"
-                            >
-                                Demo
-                            </button>
-                        </div>
-                    </div>
-                    <div class="project-container color-container hidden">
-                        <div class="article-container">
-                            <img 
-                                src="./assets/tradr.png" 
-                                alt="Project 1"
-                                class="project-img"
-                            />
-                        </div>
-                        <h2 class="project-sub-title project-title">Card Tracker</h2>
-                        <div class="btn-container">
-                            <button 
-                                class="btn btn-color-2 project-btn" 
-                                onclick=
-                                "window.open('https://github.com/jjacobwow3/Tradr-Acme', '_blank')"
-                            >
-                                Github
-                            </button>
-                            <button 
-                            class="btn btn-color-2 project-btn" 
-                            onclick=
-                            "window.open('https://nextjs-dashboard-olive-one-50.vercel.app/collection', '_blank')"
-                            >
-                                Demo
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <img 
-            src="./assets/arrow.png" 
-            alt="Arrow icon" 
-            class="icon arrow hidden"
-            onclick="location.href='./#contact'"
-            />         
-        </section>
-        <section id="contact">
-            <p class="section__text__p1 hidden">Get in Touch</p>
-            <h1 class="title hidden">Contact Me</h1>
-            <div class="contact-info-upper-container hidden">
-                <div class="contact-info-container">
-                    <img src="./assets/email.png" 
-                    alt="Email icon"
-                    class="icon contact-icon email-icon"
-                    />
-                    <p><a href="mailto:20yzm@queensu.ca">20yzm@queensu.ca</a></p>
-                </div>
-                
-                <div class="contact-info-container">
-                    <img src="./assets/linkedin.png" 
-                    alt="Linkedin icon"
-                    class="icon contact-icon"
-                    />
-                    <p><a href="https://www.linkedin.com/in/jacobma03/" target="_blank">LinkedIn</a></p>
-                </div>
-            </div>
-            <footer class="hidden">
-                <nav>
-                    <div class="nav-links-container">
-                        <ul class="nav-links">
-                            <li><a href="#about">About</a></li>
-                            <li><a href="#skills">Skills</a></li>
-                            <li><a href="#projects">Projects</a></li>
-                        </ul>
-                    </div>
-                </nav>
-            </footer>
-        </section>
-        <script src="app.js"></script>
-        <script src="script.js"></script>
-    </body>
+<style>
+.top{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--ink);display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;min-height:52px}
+.top .id{font-weight:900;font-size:18px;letter-spacing:-.02em;text-decoration:none}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:center}
+.top nav a{text-decoration:none;padding:12px 0;position:relative}
+.top nav a::after{content:"";position:absolute;left:0;bottom:8px;height:1px;width:0;background:var(--ink);transition:width .3s}
+.top nav a:hover::after{width:100%}
+@media(max-width:640px){.top{grid-template-columns:1fr auto}.top nav{grid-column:1/-1;justify-content:flex-start;order:3}}
+</style>
+<header class="top px">
+  <a class="id" href="#top">JACOB MA</a>
+  <nav class="m"><a href="#archive">Archive</a><a href="#materials">Materials</a><a href="#contact">Contact</a></nav>
+  <span class="m" id="clock">Toronto --:--:--</span>
+</header>
+
+<style>
+.hero{border-bottom:1px solid var(--ink);overflow:hidden}
+.giant{font-weight:900;font-size:clamp(84px,21.5vw,380px);line-height:.8;letter-spacing:-.065em;margin:0;white-space:nowrap;padding:clamp(18px,2vw,30px) 0 0;transform:translateX(var(--sx,0));will-change:transform}
+.giant span{display:inline-block;transform:translateY(105%);animation:rise 1.1s cubic-bezier(.2,.8,.1,1) forwards}
+.giant span:nth-child(2){animation-delay:.12s}
+@keyframes rise{to{transform:none}}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);border-top:1px solid var(--ink);margin-top:clamp(14px,2vw,26px)}
+.hg>div{padding:18px max(1.5vw,12px) 22px;border-right:1px solid var(--ink)}
+.hg>div:last-child{border-right:0}
+.spec{width:100%;border-collapse:collapse}
+.spec td{border-bottom:1px solid var(--ink);padding:9px 0;vertical-align:top}
+.spec td:first-child{color:var(--mid);width:42%}
+.ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:#111;cursor:crosshair}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 30%;filter:grayscale(1) contrast(1.25) brightness(1.05);transform:scale(1.12);animation:zoom 2.2s cubic-bezier(.2,.8,.1,1) forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.ph .x,.ph .y{position:absolute;background:rgba(255,255,255,.7);pointer-events:none;opacity:0;transition:opacity .2s}
+.ph .x{left:0;right:0;height:1px;top:50%}.ph .y{top:0;bottom:0;width:1px;left:50%}
+.ph:hover .x,.ph:hover .y,.ph:hover .rd{opacity:1}
+.ph .rd{position:absolute;left:10px;top:10px;color:#fff;opacity:0;transition:opacity .2s;mix-blend-mode:difference}
+.ph .tag{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;padding:10px;color:#fff;mix-blend-mode:difference}
+.bio p{margin:0 0 14px;font-size:17px;max-width:46ch}
+.bio .big{font-weight:700;font-size:clamp(22px,2.2vw,30px);line-height:1.12;letter-spacing:-.02em}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--ink);text-decoration:none;transition:background .2s,color .2s}
+.btn:hover,.btn.d{background:var(--ink);color:var(--bg)}.btn.d:hover{background:transparent;color:var(--ink)}
+@media(max-width:860px){.hg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hg .phc{grid-column:1/-1;order:-1;border-right:0;border-bottom:1px solid var(--ink)}.hg>div:nth-child(1){border-right:1px solid var(--ink)}}
+@media(max-width:560px){.hg{grid-template-columns:minmax(0,1fr)}.hg>div{border-right:0!important;border-bottom:1px solid var(--ink)}}
+</style>
+<section class="hero" id="top">
+  <h1 class="giant px" id="giant" aria-label="Jacob Ma"><span>JACOB</span> <span>MA</span></h1>
+  <div class="hg">
+    <div>
+      <table class="spec m">
+        <tr><td>Role</td><td>Software developer</td></tr>
+        <tr><td>Base</td><td>Toronto, CA</td></tr>
+        <tr><td>Education</td><td>Queen's University — Computing, graduate</td></tr>
+        <tr><td>Focus</td><td>Full-stack / game dev</td></tr>
+        <tr><td>Status</td><td><span id="blink">●</span> Available</td></tr>
+      </table>
+    </div>
+    <div class="phc" style="padding:0">
+      <div class="ph" id="ph">
+        <img src="me.jpg" alt="Portrait of Jacob Ma">
+        <div class="x" id="cx"></div><div class="y" id="cy"></div>
+        <span class="rd m" id="rd">X 000 / Y 000</span>
+        <div class="tag m"><span>Look 01</span><span>FW26</span></div>
+      </div>
+    </div>
+    <div class="bio">
+      <p class="big">Computing graduate building across the stack and inside game engines.</p>
+      <p>React and Next.js front ends, Flask and Node back ends, SQL and serverless data. Unity 6 on the side, for boss fights. Currently learning cybersecurity.</p>
+      <div class="btns m">
+        <a class="btn d" href="#archive">View archive</a>
+        <a class="btn" href="https://github.com/jjacobwow3">GitHub ↗</a>
+        <a class="btn" href="https://www.linkedin.com/in/jacobma03/">LinkedIn ↗</a>
+        <a class="btn" href="assets/resume.pdf">Resume ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tk{background:var(--blk);color:var(--bg);overflow:hidden;border-bottom:1px solid var(--ink)}
+.tk .tr{display:flex;width:max-content;animation:tk 38s linear infinite}
+.tk span{padding:13px 0;white-space:nowrap}.tk span::after{content:"/";margin:0 22px;opacity:.45}
+@keyframes tk{to{transform:translateX(-50%)}}
+</style>
+<div class="tk m" aria-hidden="true"><div class="tr" id="tk"></div></div>
+
+<style>
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding-block:clamp(40px,6vw,90px) 14px}
+.sh h2{margin:0;font-weight:900;font-size:clamp(44px,8vw,120px);line-height:.85;letter-spacing:-.05em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid var(--ink)}
+.it{position:relative;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:clamp(18px,2.4vw,32px) max(1.5vw,12px);display:flex;flex-direction:column;gap:14px;overflow:hidden;isolation:isolate;transition:color .35s,opacity .8s ease,transform .8s cubic-bezier(.2,.7,.1,1)}
+.it:nth-child(2n){border-right:0}.it:last-child{border-bottom:0}.it:nth-child(odd):last-child{grid-column:1/-1;border-right:0}
+.it::before{content:"";position:absolute;inset:0;background:var(--blk);transform:scaleY(0);transform-origin:bottom;transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:-1}
+.it:hover{color:var(--bg)}.it:hover::before{transform:scaleY(1)}
+.it .hd{display:flex;justify-content:space-between;gap:10px}
+.it h3{margin:0;font-weight:900;font-size:clamp(36px,4.6vw,68px);line-height:.88;letter-spacing:-.045em}
+.it p{margin:0;max-width:54ch}
+.it table{width:100%;border-collapse:collapse;margin-top:auto}
+.it td{border-top:1px solid currentColor;padding:7px 0}.it td:first-child{opacity:.6;width:30%}
+.it a.go,.it span.go{align-self:flex-start;text-decoration:none;padding:8px 0;border-bottom:1px solid currentColor}
+.it span.go{opacity:.6;border-bottom-style:dashed}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.it{border-right:0}.it:nth-last-child(2){border-bottom:1px solid var(--ink)}}
+</style>
+<section id="archive" class="px">
+  <div class="sh"><h2>ARCHIVE</h2><span class="m">05 items / 2024–2026</span></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<style>
+.mat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--ink)}
+.mat>div{border-right:1px solid var(--ink);padding:16px max(1.2vw,10px) 26px}
+.mat>div:last-child{border-right:0}
+.mat h3{margin:0 0 14px;font-weight:500}
+.mat ul{list-style:none;margin:0;padding:0}
+.mat li{font-weight:700;font-size:clamp(18px,1.7vw,24px);letter-spacing:-.02em;line-height:1.45}.mat .rw{display:flex;justify-content:space-between;gap:8px}
+.mat li small{font:400 12px "JetBrains Mono",monospace;color:var(--mid);align-self:center}
+.bar{height:3px;background:var(--pale);margin:2px 0 8px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--ink);transition:width 1.2s cubic-bezier(.2,.8,.1,1)}
+.mat.in .bar i{width:var(--w)}
+@media(max-width:900px){.mat{grid-template-columns:repeat(2,minmax(0,1fr))}.mat>div:nth-child(2){border-right:0}.mat>div:nth-child(-n+2){border-bottom:1px solid var(--ink)}}
+@media(max-width:480px){.mat{grid-template-columns:minmax(0,1fr)}.mat>div{border-right:0;border-bottom:1px solid var(--ink)}}
+</style>
+<section id="materials" class="px">
+  <div class="sh"><h2>MATERIALS</h2><span class="m">Composition</span></div>
+  <div class="mat" id="mat"></div>
+</section>
+
+<style>
+.ct{background:var(--blk);color:var(--bg);margin-top:clamp(40px,6vw,90px)}
+.ct h2{margin:0;font-weight:900;font-size:clamp(70px,17vw,300px);line-height:.8;letter-spacing:-.065em;padding-top:clamp(24px,3vw,40px);white-space:nowrap;transform:translateX(var(--sx2,0))}
+.cl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #444;margin-top:clamp(20px,3vw,40px)}
+.cl a{display:flex;flex-direction:column;gap:30px;padding:16px max(1.2vw,10px) 22px;border-right:1px solid #444;text-decoration:none;transition:background .25s,color .25s;overflow-wrap:anywhere}
+.cl a:last-child{border-right:0}
+.cl a:hover{background:var(--bg);color:var(--ink)}
+.cl b{font-size:clamp(17px,1.6vw,22px);letter-spacing:-.02em}
+.cl .m{opacity:.6}
+.ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-block:16px;border-top:1px solid #444;opacity:.7}
+@media(max-width:860px){.cl{grid-template-columns:repeat(2,minmax(0,1fr))}.cl a:nth-child(2){border-right:0}.cl a:nth-child(-n+2){border-bottom:1px solid #444}}
+@media(max-width:480px){.cl{grid-template-columns:minmax(0,1fr)}.cl a{border-right:0;border-bottom:1px solid #444}}
+</style>
+<section class="ct" id="contact">
+  <h2 class="px" id="ctg">CONTACT</h2>
+  <div class="cl px">
+    <a href="mailto:20yzm@queensu.ca"><span class="m">Email</span><b>20yzm@queensu.ca</b></a>
+    <a href="https://www.linkedin.com/in/jacobma03/"><span class="m">LinkedIn ↗</span><b>in/jacobma03</b></a>
+    <a href="https://github.com/jjacobwow3"><span class="m">GitHub ↗</span><b>jjacobwow3</b></a>
+    <a href="https://open.spotify.com/user/xo9vhq71lg0u15rligw9s0exc"><span class="m">Spotify ↗</span><b>On rotation</b></a>
+  </div>
+  <div class="ft px m"><span>© 2026 Jacob Ma</span><span>Open to full-time roles and collaborations</span><a href="#top" style="text-decoration:none">Back to top ↑</a></div>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const GH='https://github.com/jjacobwow3/';
+const items=[
+ {t:'Audio Twin Finder',y:'2026',d:'A live web app that matches people with their Spotify Wrapped "audio twin." Upload your Wrapped screenshots and get paired with the person who shares your twin.',stack:'Web / Render / Turso',st:'Live',url:GH+'audio-twin-finder'},
+ {t:'Project M2',y:'2026',d:'A 2D boss-rush roguelite in Unity 6. Mega Man-style movement, run-building weapon augments, a Hades-style weapon system and multi-phase bosses.',stack:'Unity 6 / C# / URP 2D',st:'In production',url:''},
+ {t:'Davy Blackjack',y:'2024',d:'A blackjack card game written in C#.',stack:'C#',st:'Complete',url:GH+'davy-blackjack-1'},
+ {t:'Person Identifier',y:'2024',d:'A Python project for identifying people in images.',stack:'Python / Computer vision',st:'Complete',url:GH+'Person-Identifier'},
+ {t:'Archivle',y:'2026',d:'A personal project, now live.',stack:'TBA',st:'Live',url:'',lk:'Live'}
+];
+const mats=[
+ ['Languages',['Python','Java','C#','C / C++','JavaScript','TypeScript','HTML / CSS','PHP']],
+ ['Frameworks',['React','Next.js','Node.js','Angular','Flask','Django','Qt','SFML','Tailwind']],
+ ['Data / hosting',['PostgreSQL','MySQL','MongoDB','Firebase','Turso','Vercel','Render']],
+ ['Tools',['Unity','Git / GitHub','Jira','Figma','OpenCV','Jupyter','scikit-learn']]
+];
+const pad=n=>String(n).padStart(3,'0');
+document.getElementById('grid').innerHTML=items.map((r,i)=>`<article class="it rv"><div class="hd m"><span>Item ${pad(i+1)}</span><span>${esc(r.y)}</span></div><h3>${esc(r.t.toUpperCase())}</h3><p>${esc(r.d)}</p><table class="m"><tr><td>Stack</td><td>${esc(r.stack)}</td></tr><tr><td>Status</td><td>${esc(r.st)}</td></tr></table>${r.url?`<a class="go m" href="${esc(r.url)}">View repo ↗</a>`:`<span class="go m">${esc(r.lk||'Coming soon')}</span>`}</article>`).join('');
+document.getElementById('mat').innerHTML=mats.map(([h,l])=>`<div><h3 class="m">${esc(h)}</h3><ul>${l.map((x,j)=>`<li><span class="rw">${esc(x)}<small>${pad(j+1)}</small></span><div class="bar"><i style="--w:${100-j*9}%"></i></div></li>`).join('')}</ul></div>`).join('');
+const words=['Jacob Ma','Software developer','Full-stack','Game dev','Toronto','Queen\'s Computing graduate','Archivle','Unity 6','React','Next.js','Flask','PostgreSQL','Available'];
+const row=words.map(w=>`<span>${esc(w)}</span>`).join('');document.getElementById('tk').innerHTML=row+row;
+
+const clock=document.getElementById('clock');
+const tick=()=>{try{clock.textContent='Toronto '+new Date().toLocaleTimeString('en-GB',{timeZone:'America/Toronto',hour12:false})}catch(e){clock.textContent='Toronto '+new Date().toLocaleTimeString('en-GB',{hour12:false})}};
+tick();setInterval(tick,1000);
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv,.mat,.sh').forEach((el,i)=>{if(el.classList.contains('rv'))el.style.transitionDelay=(i%4*80)+'ms';io.observe(el)});
+
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!still){
+ const g=document.getElementById('giant'),c2=document.getElementById('ctg');
+ const onScroll=()=>{const y=scrollY;g.style.setProperty('--sx',(-y*0.35)+'px');const b=c2.getBoundingClientRect();c2.style.setProperty('--sx2',((b.top-innerHeight)*0.25)+'px')};
+ addEventListener('scroll',onScroll,{passive:true});onScroll();
+ const ph=document.getElementById('ph'),cx=document.getElementById('cx'),cy=document.getElementById('cy'),rd=document.getElementById('rd');
+ ph.addEventListener('pointermove',e=>{const b=ph.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;cx.style.top=y+'px';cy.style.left=x+'px';rd.textContent='X '+pad(Math.round(x))+' / Y '+pad(Math.round(y))});
+ const bl=document.getElementById('blink');setInterval(()=>{bl.style.opacity=bl.style.opacity==='0'?'1':'0'},700);
+}
+}
+</script>
+</body>
 </html>

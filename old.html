@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Jacob Ma</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="mediaqueries.css">
+
+    </head>
+    <body>
+        <nav role="main" id="desktop-nav">
+            <div class="logo">Jacob Ma 🔥</div>
+            <div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <nav role="main" id="hamburger-nav">
+            <div class="logo">Jacob Ma 🔥</div>
+            <div class="hamburger-menu">
+                <div class="hamburger-icon" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="menu-links">
+                    <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                    <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+                    <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                    <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+                </div>
+            </div>
+        </nav>
+        <section id="profile">
+            <div class="section__pic-container2">
+                <img src="./assets/Jacob.jpg" alt="profile pic" />
+            </div>
+            <div class="section__text">
+                <p class="section__text__p1">Hello, I'm</p>
+                <h1 class="title"> Jacob Ma </h1>
+                <p class="section_text_p2"> Software Developer </p>
+                <div class="btn-container">
+                    <button class="btn btn-color-2" onclick="window.open('./assets/resume.pdf')">
+                    Download CV
+                </button>
+                <button class="btn btn-color-1" onclick="location.href='./#contact'">
+                    Contact Info
+                </button>
+                </div>
+                <div id="socials-container">                 
+                    <a href="https://www.linkedin.com/in/jacobma03/" target="_blank">
+                        <img 
+                            width="35" 
+                            src="./assets/linkedin.png" 
+                            alt = "My LinkedIn profile"
+                            class="icon">
+                    </a>
+                    <a href="https://github.com/bleed3m" target="_blank">
+                        <img 
+                            src="./assets/github.png" 
+                            alt = "My Github profile" 
+                            class="icon">
+                    </a>
+                    <a href="https://open.spotify.com/user/xo9vhq71lg0u15rligw9s0exc?si=04834df1ee8a4995" target="_blank">
+                        <img src="./assets/spotify.png" alt = "My Spotify profile" 
+                        class="icon">
+                    </a>                
+                </div>
+            </div>     
+        </section>
+        <section id="about" >
+            <p class="section__text__p1 hidden">Get To Know More</p>
+            <h1 class="title hidden">About Me</h1>
+            <div class="section-container hidden"> 
+                <div class="section__pic-container">
+                    <img 
+                        height="80"
+                        src="./assets/crown.png"
+                        alt="Profile picture"
+                        class="crown mobile-hide"
+                    />
+                    <img 
+                        height="555"
+                        src="./assets/picture1.jpg"
+                        alt="Profile picture"
+                        class="about-pic"
+                    />
+                </div>
+                <div class="about-details-container">
+                    <div class="about-containers">
+                        <div class="text-container">
+                            <p3>Hi, I'm Jacob Ma. I'm a full stack 
+                                and game developer currently studying 
+                                at Queen's University in the computing 
+                                program. Outside of coding, I love to 
+                                stay active by playing basketball, and 
+                                I enjoy playing video games with my friends.
+                            </p3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <img 
+            src="./assets/arrow.png" 
+            alt="Arrow icon" 
+            class="icon arrow hidden"
+            onclick="location.href='./#skills'"
+            />
+        </section>        
+        <section id="skills">
+            <p class="section__text__p1 hidden">My Favourite</p>
+            <h1 class="title hidden">Skills</h1>
+            <div class="skills-big-container">
+                <div class="skills-container-container">
+                    <div class="skills-container color-container hidden">
+                        <h2 class="project-sub-title project-title">Languages</h2>
+                        <div class="skills-article-container">
+                            <img
+                                src="./assets/skill_icons/python.png"
+                                alt="Python"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/java.png"
+                                alt="Java"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/c.png"
+                                alt="C"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/cpp.png"
+                                alt="C++"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/html.png"
+                                alt="html"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/css.png"
+                                alt="css"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/js.png"
+                                alt="js"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/ts.png"
+                                alt="ts"
+                                class="skills-icon bounce"
+                            />
+                        </div>                
+                    </div>
+                    <div class="skills-container color-container hidden">
+                        <h3 class="project-sub-title project-title">Frameworks and Databases</h3>
+                        <div class="skills-article-container">
+                            <img
+                                src="./assets/skill_icons/react.png"
+                                alt="React"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/node.png"
+                                alt="Node"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/qt.png"
+                                alt="qt"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/firebase.png"
+                                alt="Firebase"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/sfml.png"
+                                alt="sfml"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/angular.png"
+                                alt="Angular"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/flask.png"
+                                alt="Flask"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/next.png"
+                                alt="Next.js"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/mysql.png"
+                                alt="MySQL"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/postgresql.png"
+                                alt="PostgreSQL"
+                                class="skills-icon bounce"
+                            />
+                        </div>                
+                    </div>
+                    <div class="skills-container color-container hidden">
+                        <h2 class="project-sub-title project-title">Tools</h2>
+                        <div class="skills-article-container">
+                            <img
+                                src="./assets/skill_icons/jira.png"
+                                alt="Jira"
+                                class="skills-icon bounce"
+                                />
+                            <img
+                                src="./assets/skill_icons/git.png"
+                                alt="Git"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/unity.png"
+                                alt="Unity"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/figma.png"
+                                alt="figma"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/opencv.png"
+                                alt="opencv"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/jupyter.png"
+                                alt="jupyter"
+                                class="skills-icon bounce"
+                            />
+                            <img
+                                src="./assets/skill_icons/sklearn.png"
+                                alt="sklearn"
+                                class="skills-icon bounce"
+                            />
+                        </div>                
+                    </div>
+                </div>
+            </div>
+            <img
+                src="./assets/arrow.png"
+                alt="Arrow icon"
+                class="icon arrow hidden"
+                onclick="location.href='./#projects'"
+            />            
+        </section>
+        <section id="projects">
+            <p class="section__text__p1 hidden">Check Out My</p>
+            <h1 class="title hidden">Projects</h1>
+            <div class="project-details-container">
+                <div class="project-about-containers">
+                    <div class="project-container color-container hidden">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/dash.png" 
+                                alt="Project 1"
+                                class="project-img"
+                            />
+                        </div>
+                        <h2 class="project-sub-title project-title">Invoice Dashboard</h2>
+                        <div class="btn-container">
+                            <button 
+                                class="btn btn-color-2 project-btn" 
+                                onclick=
+                                "window.open('https://github.com/jjacobwow3/Tradr-Acme', '_blank')"
+                            >
+                                Github
+                            </button>
+                            <button 
+                                class="btn btn-color-2 project-btn" 
+                                onclick=
+                                "window.open('https://nextjs-dashboard-olive-one-50.vercel.app/', '_blank')"
+                            >
+                                Demo
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-container color-container hidden">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/davy.png" 
+                                alt="Project 1"
+                                class="project-img"
+                            />
+                        </div>
+                        <h2 class="project-sub-title project-title">Davy Blackjack</h2>
+                        <div class="btn-container">
+                            <button 
+                                class="btn btn-color-2 project-btn" 
+                                onclick=
+                                "window.open('https://github.com/bleed3m/davy-blackjack-1','_blank')"
+                            >
+                                Github
+                            </button>
+                            <button 
+                                class="btn btn-color-2 project-btn" 
+                                onclick=
+                                "window.open('https://youtu.be/UZny70cxQPM','_blank')"
+                            >
+                                Demo
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-container color-container hidden">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/personIdentifier.png" 
+                                alt="Project 1"
+                                class="project-img"
+                            />
+                        </div>
+                        <h5 class="project-sub-title project-title">Person Identifier</h5>
+                        <div class="btn-container">
+                            <button 
+                                class="btn btn-color-2 project-btn" 
+                                onclick=
+                                "window.open('https://github.com/jjacobwow3/Person-Identifier', '_blank')""
+                            >
+                                Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick=
+                            "window.open('https://youtu.be/_PdOTFDaH2s','_blank')"
+                            >
+                                Demo
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-container color-container hidden">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/tradr.png" 
+                                alt="Project 1"
+                                class="project-img"
+                            />
+                        </div>
+                        <h2 class="project-sub-title project-title">Card Tracker</h2>
+                        <div class="btn-container">
+                            <button 
+                                class="btn btn-color-2 project-btn" 
+                                onclick=
+                                "window.open('https://github.com/jjacobwow3/Tradr-Acme', '_blank')"
+                            >
+                                Github
+                            </button>
+                            <button 
+                            class="btn btn-color-2 project-btn" 
+                            onclick=
+                            "window.open('https://nextjs-dashboard-olive-one-50.vercel.app/collection', '_blank')"
+                            >
+                                Demo
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <img 
+            src="./assets/arrow.png" 
+            alt="Arrow icon" 
+            class="icon arrow hidden"
+            onclick="location.href='./#contact'"
+            />         
+        </section>
+        <section id="contact">
+            <p class="section__text__p1 hidden">Get in Touch</p>
+            <h1 class="title hidden">Contact Me</h1>
+            <div class="contact-info-upper-container hidden">
+                <div class="contact-info-container">
+                    <img src="./assets/email.png" 
+                    alt="Email icon"
+                    class="icon contact-icon email-icon"
+                    />
+                    <p><a href="mailto:20yzm@queensu.ca">20yzm@queensu.ca</a></p>
+                </div>
+                
+                <div class="contact-info-container">
+                    <img src="./assets/linkedin.png" 
+                    alt="Linkedin icon"
+                    class="icon contact-icon"
+                    />
+                    <p><a href="https://www.linkedin.com/in/jacobma03/" target="_blank">LinkedIn</a></p>
+                </div>
+            </div>
+            <footer class="hidden">
+                <nav>
+                    <div class="nav-links-container">
+                        <ul class="nav-links">
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#skills">Skills</a></li>
+                            <li><a href="#projects">Projects</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </footer>
+        </section>
+        <script src="app.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
