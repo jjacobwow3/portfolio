@@ -132,7 +132,7 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--ink
 @media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.it{border-right:0}.it:nth-last-child(2){border-bottom:1px solid var(--ink)}}
 </style>
 <section id="archive" class="px">
-  <div class="sh"><h2>ARCHIVE</h2><span class="m">05 items / 2024–2026</span></div>
+  <div class="sh"><h2>ARCHIVE</h2><span class="m">06 items / 2024–2026</span></div>
   <div class="grid" id="grid"></div>
 </section>
 
@@ -211,6 +211,7 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--ink
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const GH='https://github.com/jjacobwow3/';
 const items=[
+ {t:'Clinic Queue',y:'2026',d:'A walk-in clinic prototype: patients check the live wait time on their phone or by calling, join the line online and get a text or email when it’s their turn, while front-desk staff search, call and manage the line. I wrote the spec and acceptance tests and directed Claude Code to build it, backed by 114 automated tests and a WCAG 2.2 AA accessibility audit.',stack:'Node.js / Express / SQLite',st:'Prototype',url:GH+'clinic-queue',live:'https://codespaces.new/jjacobwow3/clinic-queue?quickstart=1',liveLk:'Run it in Codespaces'},
  {t:'Spotify Audio Twin Finder',y:'2026',d:'A live web app that matches people with their Spotify Wrapped "audio twin." Upload your Wrapped screenshots and get paired with the person who shares your twin.',stack:'Web / Render / Turso',st:'Live',url:GH+'audio-twin-finder',live:'https://audio-twin-finder.onrender.com',liveLk:'Try it'},
  {t:'Project M2',y:'2026',d:'A Pokémon fan game: a 2D boss-rush roguelite in Unity 6 where you take on legendary Pokémon like Ho-Oh, Kyogre and Rayquaza. Mega Man-style movement, run-building weapon augments, a Hades-style weapon system and multi-phase bosses.',stack:'Unity 6 / C# / URP 2D',st:'In production',url:''},
  {t:'Archivle',y:'2026',d:'A daily guessing game for archive fashion. Name the runway collection in six guesses as clues unlock, from McQueen to Margiela to Demna-era Balenciaga, with Daily, Practice and Streak modes across 67 collections.',stack:'HTML / CSS / JavaScript',st:'Live',url:GH+'archivle',live:'https://jjacobwow3.github.io/archivle/'},
